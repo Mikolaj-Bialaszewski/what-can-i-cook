@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <!-- The app icon: a frying pan with a fried egg, on the app's purple. Source for the PNG icons. -->
+  <rect width="512" height="512" fill="#8b3dff"/>
+  <rect x="318" y="234" width="170" height="44" rx="22" fill="#2a2433"/>
+  <rect x="300" y="244" width="40" height="24" fill="#4a4256"/>
+  <circle cx="190" cy="256" r="146" fill="#4a4256"/>
+  <circle cx="190" cy="256" r="124" fill="#2a2433"/>
+  <path d="M118 252 C116 202 166 182 200 192 C244 204 262 234 252 272 C242 312 200 324 164 316 C130 308 119 282 118 252 Z" fill="#ffffff"/>
+  <circle cx="182" cy="252" r="36" fill="#ffc53d"/>
+  <circle cx="170" cy="240" r="10" fill="#ffe08a"/>
+</svg>
